@@ -1,0 +1,4 @@
+# Versions exercised by the verification report; install the package separately.
+markdown-it-py==4.2.0
+mdurl==0.1.2
+PyYAML==6.0.3

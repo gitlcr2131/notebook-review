@@ -1,0 +1,10 @@
+.venv/
+.venv-wsl/
+__pycache__/
+*.egg-info/
+build/
+dist/
+.env
+.env.*
+*.pyc
+dev-vault/_backups/
